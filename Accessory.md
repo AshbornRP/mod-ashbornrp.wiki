@@ -8,7 +8,20 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 
 ### Schweife
 
+- Runder Bommel
+- Echsenschwanz
+- Dünner Katzen Puschel
+- Dämonenschweif mit Spitze
+
+### Körper Models
+
+- Schlangenkörper
+- Spinnenkörper
+
 ### Anderes
+- Axolotl Antennen
+- Insekten Fühler
+
 
 ## Item Accessory
 
