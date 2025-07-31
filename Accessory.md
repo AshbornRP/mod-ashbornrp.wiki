@@ -12,11 +12,14 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 - Echsenschwanz
 - Dünner Katzen Puschel
 - Dämonenschweif mit Spitze
+- Vogelfedern
 
 ### Körper Models
 
 - Schlangenkörper
 - Spinnenkörper
+- Knochen
+- ???
 
 ### Anderes
 - Axolotl Antennen
@@ -24,5 +27,32 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 
 
 ## Item Accessory
+
+### Ohren
+- Bären Ohren
+- Hasenohren
+- Hundeohren
+- Katzenohren
+- Elfen Ohren
+- Große Elfenohren
+- Puschelohren
+- Runde Ohren
+
+### Hörner
+- Drachenhörner
+- Satyr Hörner
+- Auf dem Kopf anliegende Hörner
+- Stacheln mittig
+- Stacheln 2 reihig
+- Einhornhorn
+- Ziegenhörner
+- Elchgeweih
+
+### Gesicht
+- Schnabel
+- Beißwerkzeug
+- Schweinekeiler
+- Tierschnauze
+
 
 Item Accessories nutzt das BlockBench `Java Block/Item` Template, und können dafür mithilfe von verschiedenen Tint Index Werten verschieden einfärbbare Flächen definiert bekommen.
