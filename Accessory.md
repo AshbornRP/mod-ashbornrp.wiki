@@ -6,9 +6,9 @@ Spieler können verschiedenste, und potenziell alle, Accessories (gleichzeitig) 
 
 Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+ Yarn` Template erstellt und animiert werden.
 
-###Schweife
+### Schweife
 
-###Anderes
+### Anderes
 
 ## Item Accessory
 
