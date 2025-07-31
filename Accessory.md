@@ -6,6 +6,10 @@ Spieler können verschiedenste, und potenziell alle, Accessories (gleichzeitig) 
 
 Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+ Yarn` Template erstellt und animiert werden.
 
+###Schweife
+
+###Anderes
+
 ## Item Accessory
 
 Item Accessories nutzt das BlockBench `Java Block/Item` Template, und können dafür mithilfe von verschiedenen Tint Index Werten verschieden einfärbbare Flächen definiert bekommen.
