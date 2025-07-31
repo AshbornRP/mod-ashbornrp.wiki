@@ -8,4 +8,4 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 
 ## Item Accessory
 
-Accessory nutzt das BlockBench `Java Block/Item` Template, und kann dafür mithilfe von verschiedenen Tint Index Werten verschieden einfärbbare Flächen definiert bekommen.
+Item Accessories nutzt das BlockBench `Java Block/Item` Template, und können dafür mithilfe von verschiedenen Tint Index Werten verschieden einfärbbare Flächen definiert bekommen.
