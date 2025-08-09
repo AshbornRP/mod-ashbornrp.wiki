@@ -81,13 +81,29 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 
 ### Hörner
 - Drachenhörner
+<img width="399" height="336" alt="image" src="https://github.com/user-attachments/assets/a1411d8d-4950-4d74-a0d2-a8c54d8e83b4" />
+
 - Satyr Hörner
+<img width="264" height="330" alt="image" src="https://github.com/user-attachments/assets/fc0fdf5e-560b-4b3b-ac95-ba614c434fd1" />
+
 - Auf dem Kopf anliegende Hörner
+<img width="323" height="339" alt="image" src="https://github.com/user-attachments/assets/a1c13876-6735-4384-b6e3-35f5c77353cb" />
+
 - Stacheln mittig
+<img width="270" height="294" alt="image" src="https://github.com/user-attachments/assets/dfed55b3-73b4-47ea-bfa3-cbf894773f2a" />
+
 - Stacheln 2 reihig
+<img width="314" height="309" alt="image" src="https://github.com/user-attachments/assets/6070b70e-0431-4b47-8dc7-8e0feedab9b2" />
+
 - Einhornhorn
+<img width="377" height="398" alt="image" src="https://github.com/user-attachments/assets/5fb4fea4-4798-4ed6-a460-edf50e6f32ec" />
+
 - Ziegenhörner
+<img width="292" height="297" alt="image" src="https://github.com/user-attachments/assets/99f0f8ea-61e0-422d-bedf-e9d5346eb661" />
+
 - Elchgeweih
+<img width="452" height="420" alt="image" src="https://github.com/user-attachments/assets/b29b9e17-3bac-4857-a837-d89b1b9a0c7e" />
+
 
 ### Gesicht
 - Schnabel
