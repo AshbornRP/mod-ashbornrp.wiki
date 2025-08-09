@@ -39,7 +39,7 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 - ##### ???
 <img width="281" height="383" alt="image" src="https://github.com/user-attachments/assets/4c8cef99-04d4-47ac-93b2-41d265a07c29" />
 
-### Anderes
+### Kopf
 - ##### Axolotl Antennen
 <img width="307" height="287" alt="image" src="https://github.com/user-attachments/assets/4c68fc8e-fd1e-4693-9a5e-14bca857883e" />
 
