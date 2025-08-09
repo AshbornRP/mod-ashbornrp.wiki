@@ -8,7 +8,7 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 
 ### Schweife
 
-- Runder Bommel
+- #### Runder Bommel
 <img width="262" height="350" alt="image" src="https://github.com/user-attachments/assets/4930e9be-5ee6-456b-bf19-3b09ae6d1581" />
 
 - Echsenschwanz
