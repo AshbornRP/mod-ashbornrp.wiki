@@ -107,9 +107,17 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 
 ### Gesicht
 - Schnabel
+<img width="346" height="290" alt="image" src="https://github.com/user-attachments/assets/b5b36c40-1ab6-4b9e-bc04-44993e5765e2" />
+
 - Beißwerkzeug
+<img width="275" height="288" alt="image" src="https://github.com/user-attachments/assets/7ef1155a-a562-416d-b003-b8f7333924dc" />
+
 - Schweinekeiler
+<img width="408" height="312" alt="image" src="https://github.com/user-attachments/assets/117106cc-1361-45ed-b87e-5199eff3868d" />
+
 - Tierschnauze
+<img width="356" height="337" alt="image" src="https://github.com/user-attachments/assets/54d729b7-a07a-4f30-a531-2b23208108d3" />
+
 
 
 Item Accessories nutzt das BlockBench `Java Block/Item` Template, und können dafür mithilfe von verschiedenen Tint Index Werten verschieden einfärbbare Flächen definiert bekommen.
