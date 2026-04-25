@@ -138,6 +138,8 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 - ##### Kroska Schnauze
 <img width="450" height="352" alt="image" src="https://github.com/user-attachments/assets/5a5f8cb3-83f4-4db4-b4dd-d13692745641" />
 
+### Hariges
+<img width="361" height="356" alt="image" src="https://github.com/user-attachments/assets/82a1020e-0b21-4140-9bc8-86e47bd758b4" />
 
 
 Item Accessories nutzt das BlockBench `Java Block/Item` Template, und können dafür mithilfe von verschiedenen Tint Index Werten verschieden einfärbbare Flächen definiert bekommen.
