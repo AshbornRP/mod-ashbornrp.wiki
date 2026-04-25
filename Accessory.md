@@ -24,6 +24,10 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 - ##### Vogelfedern
 <img width="388" height="402" alt="image" src="https://github.com/user-attachments/assets/82f81a61-5423-4539-b70f-2ff4bc5056c0" />
 
+- ##### Flacher Schweif
+<img width="354" height="364" alt="image" src="https://github.com/user-attachments/assets/f13bbce6-20ff-4187-9be5-723dfb3dee70" />
+
+
 ### Körper Models
 
 - ##### Schlangenkörper
@@ -78,6 +82,10 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 - ##### Runde Ohren
 <img width="287" height="270" alt="image" src="https://github.com/user-attachments/assets/7438cd30-dc32-4383-9bdd-49ca9b41b931" />
 
+- ##### Ork Ohren
+<img width="429" height="377" alt="image" src="https://github.com/user-attachments/assets/4f626137-64ad-4eec-8967-282ba55ca438" />
+
+
 
 ### Hörner
 - ##### Drachenhörner
@@ -104,6 +112,12 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 - ##### Elchgeweih
 <img width="452" height="420" alt="image" src="https://github.com/user-attachments/assets/b29b9e17-3bac-4857-a837-d89b1b9a0c7e" />
 
+- ##### Dämonen Hörner
+<img width="390" height="429" alt="image" src="https://github.com/user-attachments/assets/eef0d00e-6c7e-4979-96ab-801fb1aedf18" />
+
+- #####
+<img width="387" height="401" alt="image" src="https://github.com/user-attachments/assets/4f44e062-bc6d-4616-b786-9505ebf861e6" />
+
 
 ### Gesicht
 - ##### Schnabel
@@ -117,6 +131,12 @@ Animierte accessories können über das BlockBench `Modded Entity - Fabric 1.17+
 
 - ##### Tierschnauze
 <img width="356" height="337" alt="image" src="https://github.com/user-attachments/assets/54d729b7-a07a-4f30-a531-2b23208108d3" />
+
+- ##### Scharfer Schnabel
+<img width="398" height="331" alt="image" src="https://github.com/user-attachments/assets/66ed6efb-2536-45e8-973d-534891220ed5" />
+
+- ##### Kroska Schnauze
+<img width="450" height="352" alt="image" src="https://github.com/user-attachments/assets/5a5f8cb3-83f4-4db4-b4dd-d13692745641" />
 
 
 
