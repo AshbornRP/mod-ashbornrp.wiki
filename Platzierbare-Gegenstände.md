@@ -2,3 +2,88 @@
 
 Plüschtiere sind Items, die mit Ashborn Season 3 eingeführt wurden. Sie quietschen und lassen sich auch als Blöcke aufstellen.
 Manche Plüschtiere haben auch zusätzliche, geheime Funktionen, die sich erkunden lassen.
+
+## Kuscheltiere
+
+- ##### Gnaf Kuscheltier
+<img width="424" height="465" alt="image" src="https://github.com/user-attachments/assets/add19b79-c6c5-44ab-ba76-c8f10bc19010" />
+<img width="452" height="199" alt="image" src="https://github.com/user-attachments/assets/67fe622b-b569-40cb-b21c-2c1f1f9c087e" />
+
+- ##### Aravel Kuscheltier
+<img width="395" height="486" alt="image" src="https://github.com/user-attachments/assets/80ec0bc8-c9bc-4849-bf1f-9d4858b4ac11" />
+<img width="452" height="200" alt="image" src="https://github.com/user-attachments/assets/aa0f2cf5-f7be-4ecc-8eef-29d0b4a211e0" />
+
+- ##### Kanas Kuscheltier
+<img width="445" height="432" alt="image" src="https://github.com/user-attachments/assets/5f5dd0b4-1eeb-4338-8516-7d41a89dbf6e" />
+<img width="457" height="203" alt="image" src="https://github.com/user-attachments/assets/b50f6724-1b01-4eb8-8ed6-00390f9089a5" />
+
+- ##### Naia Kuscheltier
+<img width="414" height="467" alt="image" src="https://github.com/user-attachments/assets/f6c4415b-a8c9-403c-a05c-de94c34d10d1" />
+<img width="453" height="201" alt="image" src="https://github.com/user-attachments/assets/6232b661-d1ef-4251-a751-07f694830b94" />
+
+- ##### Cygnia Kuscheltier
+<img width="457" height="365" alt="image" src="https://github.com/user-attachments/assets/9bc8c5c7-0a2a-4d76-93f8-1804f4248530" />
+<img width="459" height="202" alt="image" src="https://github.com/user-attachments/assets/84a04b19-abf8-40b4-8f8c-c75cd83ba45a" />
+
+- ##### Splinter Kuscheltier
+<img width="404" height="470" alt="image" src="https://github.com/user-attachments/assets/bb103d5c-aa80-4b08-a4e1-511885b0955e" />
+<img width="453" height="200" alt="image" src="https://github.com/user-attachments/assets/0682bac1-d0fd-41f5-959f-7294df824fce" />
+
+- ##### Zinnia Kuscheltier
+<img width="502" height="474" alt="image" src="https://github.com/user-attachments/assets/97a2921d-f5c3-4ac6-85a7-481c4f20539f" />
+<img width="450" height="199" alt="image" src="https://github.com/user-attachments/assets/bd940da8-0e22-46bf-bbcf-598172080527" />
+
+- ##### Xanim Kuscheltier
+<img width="405" height="455" alt="image" src="https://github.com/user-attachments/assets/4ea6802b-43e2-445d-80a3-70986e9320aa" />
+<img width="451" height="198" alt="image" src="https://github.com/user-attachments/assets/da244969-70b1-4aa5-9b5b-5ec531ec19ce" />
+
+- ##### Kaen Mortis Kuscheltier
+<img width="398" height="448" alt="image" src="https://github.com/user-attachments/assets/3232c68e-90a7-4c44-a754-53a3d4a7d72d" />
+<img width="452" height="201" alt="image" src="https://github.com/user-attachments/assets/e50e77e9-a2ba-4296-9641-09f66725f5a7" />
+
+- ##### Ains Kuscheltier
+<img width="418" height="434" alt="image" src="https://github.com/user-attachments/assets/7764625b-c1e1-4833-b7fd-adc8893a8831" />
+<img width="452" height="201" alt="image" src="https://github.com/user-attachments/assets/cfe0ee9b-a198-4a3f-b4a6-bff1757d6a04" />
+
+- ##### Ira Kuscheltier
+<img width="403" height="440" alt="image" src="https://github.com/user-attachments/assets/4f971242-776a-49ad-b666-dd244a67bc5d" />
+<img width="455" height="202" alt="image" src="https://github.com/user-attachments/assets/d8540618-ecf1-4641-acf5-e5f77bf328f6" />
+
+- ##### Norath Kuscheltier
+<img width="486" height="495" alt="image" src="https://github.com/user-attachments/assets/87b685c2-7a21-4281-b45f-3d94840efbfc" />
+<img width="452" height="200" alt="image" src="https://github.com/user-attachments/assets/7683188a-802b-4603-9131-fdf733417477" />
+
+- ##### Yasu Kuscheltier
+<img width="464" height="439" alt="image" src="https://github.com/user-attachments/assets/628c7d7d-42f4-4efc-9561-7d76db09289c" />
+<img width="454" height="201" alt="image" src="https://github.com/user-attachments/assets/e2dbd0fe-f9fe-4ab8-b904-614874a22a75" />
+
+- ##### Rutiel Kuscheltier
+<img width="518" height="476" alt="image" src="https://github.com/user-attachments/assets/37861c68-ffe6-4ef3-ac29-938d1ad2386d" />
+
+- ##### Tana Ram Kuscheltier
+<img width="345" height="412" alt="image" src="https://github.com/user-attachments/assets/aa92ff61-4801-42ea-80d5-9ce5dc3d55f4" />
+
+- ##### Melantha Kuscheltier
+<img width="421" height="342" alt="image" src="https://github.com/user-attachments/assets/d5153ad5-fd97-4daa-a22a-2a7389628711" />
+<img width="454" height="203" alt="image" src="https://github.com/user-attachments/assets/5100e2ec-b9fc-4a47-99f7-a6f1014cdb89" />
+
+- ##### Minh Minh Kuscheltier
+<img width="514" height="425" alt="image" src="https://github.com/user-attachments/assets/1dc06dfa-7bb5-4c74-9be9-387743249305" />
+<img width="456" height="204" alt="image" src="https://github.com/user-attachments/assets/dc5f6927-4002-409e-a17d-d1ee4dc2baf6" />
+
+- ##### Yacon Kuscheltier
+<img width="464" height="438" alt="image" src="https://github.com/user-attachments/assets/25c3eb6b-7f2f-4c6c-af2d-45ed4d1b08bf" />
+<img width="457" height="202" alt="image" src="https://github.com/user-attachments/assets/c959fa1f-0617-49de-a223-b153df1b0fe9" />
+
+- ##### Taurion Kuscheltier
+<img width="374" height="399" alt="image" src="https://github.com/user-attachments/assets/e629cc99-4407-4327-bc3c-4acb3ac78743" />
+<img width="452" height="202" alt="image" src="https://github.com/user-attachments/assets/e4b16a1e-e744-44f1-ad45-3351b592473c" />
+
+- ##### Glühwürmchen Kuscheltier
+<img width="427" height="293" alt="image" src="https://github.com/user-attachments/assets/b87ed7e8-f0a5-4d03-a801-437dbd000319" />
+
+- ##### Bernardo Kuscheltier
+<img width="460" height="429" alt="image" src="https://github.com/user-attachments/assets/706340df-f130-4e72-bd9b-dfe46bfa20c3" />
+
+- ##### Ylith Kuscheltier
+<img width="525" height="371" alt="image" src="https://github.com/user-attachments/assets/ba704530-9334-405e-b83f-54f1af24565b" />
