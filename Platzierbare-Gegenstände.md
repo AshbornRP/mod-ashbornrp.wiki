@@ -1,3 +1,96 @@
+## Näharbeiten für den Server!
+ 
+- ##### Augenbinde
+<img width="424" height="326" alt="image" src="https://github.com/user-attachments/assets/495232e6-c428-4b2d-aeee-ebdddec332e2" />
+<img width="451" height="200" alt="image" src="https://github.com/user-attachments/assets/c8cd2c53-d55d-43aa-be52-cd76822e4754" />
+
+- ##### Schnabelhelm
+<img width="495" height="491" alt="image" src="https://github.com/user-attachments/assets/08bb756d-0f8f-4d47-b892-de7a807ec4b1" />
+
+- ##### Federkopfschmuck
+<img width="449" height="520" alt="image" src="https://github.com/user-attachments/assets/8cc6cc96-e47c-4c6e-95a8-9ec117dab014" />
+
+- ##### Hirschschädel
+<img width="640" height="426" alt="image" src="https://github.com/user-attachments/assets/8d761399-e18b-4698-9b85-abe88b1c0c8d" />
+
+- ##### Strohhut
+<img width="494" height="312" alt="image" src="https://github.com/user-attachments/assets/761fbd2e-a421-4e6e-a40a-50e53be7704c" />
+<img width="453" height="200" alt="image" src="https://github.com/user-attachments/assets/d605533e-d5a9-4f63-98a7-52b7bd52d23f" />
+
+- ##### Imkerhut
+<img width="558" height="403" alt="image" src="https://github.com/user-attachments/assets/ed02336e-f309-43d1-9637-a12957783952" />
+<img width="454" height="204" alt="image" src="https://github.com/user-attachments/assets/091f81e4-ee51-4413-8ecf-8dde1c5d769a" />
+
+- ##### Blumenreif - jede Blume möglich
+<img width="411" height="422" alt="image" src="https://github.com/user-attachments/assets/760ae820-995b-48d3-a8a1-9fc7b231cc9d" />
+<img width="465" height="210" alt="image" src="https://github.com/user-attachments/assets/05e67aa5-74fe-4da8-bea7-69a9ab85b03c" />
+
+- ##### Schutzbrille
+<img width="425" height="357" alt="image" src="https://github.com/user-attachments/assets/3d4fe45d-f87c-48a3-8c6c-575aada4d9ab" />
+<img width="373" height="300" alt="image" src="https://github.com/user-attachments/assets/938c8215-6277-4183-a6c3-8700b13199e1" />
+<img width="449" height="199" alt="image" src="https://github.com/user-attachments/assets/f313692e-64f1-4c3e-81a4-df76c46c84c0" />
+
+
+- ##### Pelzmütze
+<img width="350" height="340" alt="image" src="https://github.com/user-attachments/assets/edec6f3e-107b-4cda-8862-0184791fad4b" />
+
+- ##### Piratenhut
+<img width="341" height="331" alt="image" src="https://github.com/user-attachments/assets/5e77fe5b-d3f0-4067-94d6-d95b58907c76" />
+<img width="453" height="202" alt="image" src="https://github.com/user-attachments/assets/c2198438-620f-4403-bd4f-640cda8c1b71" />
+
+- ##### Schleife
+<img width="445" height="386" alt="image" src="https://github.com/user-attachments/assets/7a28a6bf-036f-4af0-a0e3-60cc8b463066" />
+<img width="451" height="199" alt="image" src="https://github.com/user-attachments/assets/52d0dccf-f356-481c-b63c-3491e80f127d" />
+
+- ##### Pilzhut
+<img width="430" height="334" alt="image" src="https://github.com/user-attachments/assets/562923fe-9d23-4ec5-a2f1-ab6952df2a9f" />
+<img width="509" height="368" alt="image" src="https://github.com/user-attachments/assets/1f8d54fb-26bd-4b3f-a9f2-05e827d75b20" />
+<img width="452" height="199" alt="image" src="https://github.com/user-attachments/assets/088d6645-7848-42f9-a85a-dbc9af15c36e" />
+<img width="454" height="200" alt="image" src="https://github.com/user-attachments/assets/8193eebe-9bd8-4206-af71-d4e4c0b098cf" />
+
+- ##### Hexenhut
+<img width="420" height="353" alt="image" src="https://github.com/user-attachments/assets/617412a7-a692-48b1-8810-2381112dc3fd" />
+<img width="452" height="200" alt="image" src="https://github.com/user-attachments/assets/3a013133-15c1-4d25-96b0-71a741cc0a1d" />
+
+- ##### Cowboyhut
+<img width="279" height="169" alt="image" src="https://github.com/user-attachments/assets/ba1d7d49-0239-4a85-9790-5135291fa575" />
+
+
+
+## Umhänge und Schale - ein schönes addon welches im Winde verweht wird
+
+- ##### Wolfspelz
+<img width="294" height="456" alt="image" src="https://github.com/user-attachments/assets/a3426214-2b9f-4506-aae4-53e127093ecf" />
+
+- ##### Naturumhang
+<img width="399" height="466" alt="image" src="https://github.com/user-attachments/assets/34614a65-4a20-48a3-9a71-4c59a107d790" />
+
+- ##### Schal
+<img width="271" height="376" alt="image" src="https://github.com/user-attachments/assets/684ba9d6-7eec-4d78-b07e-48ec84495a06" />
+<img width="602" height="265" alt="image" src="https://github.com/user-attachments/assets/393a986f-29bd-439b-b006-eac1e37b89a6" />
+
+## Masken - So hergerichtet das man seinem Skin nurnoch eine Kutte anziehen muss und das Gesicht freibleibt damit man es mit dieser Cosmetic bedecken kann.
+
+- ##### Pest - Schnabelmaske - jede Blumenart
+<img width="482" height="360" alt="image" src="https://github.com/user-attachments/assets/5a45c0ac-1c15-4273-a582-14adb98264f0" />
+<img width="455" height="203" alt="image" src="https://github.com/user-attachments/assets/8f3a2447-df50-4c11-bb5c-5bb3adbd1b6d" />
+
+- ##### Augenmaske - jedes Holz
+<img width="353" height="360" alt="image" src="https://github.com/user-attachments/assets/e4772d27-c14b-4fb9-8f47-149f29807730" />
+<img width="452" height="201" alt="image" src="https://github.com/user-attachments/assets/bdaa8468-c387-4faf-a0c3-f9c64d6b0a2e" />
+
+
+## Gegenstände
+
+- ##### Besen
+<img width="170" height="334" alt="image" src="https://github.com/user-attachments/assets/ff27cec1-9857-489f-853e-0c43c7bcee38" />
+<img width="602" height="266" alt="image" src="https://github.com/user-attachments/assets/b9c16801-3f41-4134-bf9a-d10aa03aa38e" />
+
+- ##### Arbeitstisch
+<img width="826" height="534" alt="image" src="https://github.com/user-attachments/assets/803af5c8-9f59-4ac8-8ad9-dd940501a227" />
+<img width="601" height="267" alt="image" src="https://github.com/user-attachments/assets/f4485e84-f884-4f63-b35b-49ad41770ee1" />
+
+
 ## Plüschtiere
 
 Plüschtiere sind Items, die mit Ashborn Season 3 eingeführt wurden. Sie quietschen und lassen sich auch als Blöcke aufstellen.
@@ -87,3 +180,5 @@ Manche Plüschtiere haben auch zusätzliche, geheime Funktionen, die sich erkund
 
 - ##### Ylith Kuscheltier
 <img width="525" height="371" alt="image" src="https://github.com/user-attachments/assets/ba704530-9334-405e-b83f-54f1af24565b" />
+
+
