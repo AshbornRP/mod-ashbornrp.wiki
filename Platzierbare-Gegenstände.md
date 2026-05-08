@@ -6,9 +6,12 @@
 
 - ##### Schnabelhelm
 <img width="495" height="491" alt="image" src="https://github.com/user-attachments/assets/08bb756d-0f8f-4d47-b892-de7a807ec4b1" />
+<img width="603" height="270" alt="image" src="https://github.com/user-attachments/assets/119888bc-6b76-4510-8179-c40ffa24493b" />
 
 - ##### Federkopfschmuck
 <img width="449" height="520" alt="image" src="https://github.com/user-attachments/assets/8cc6cc96-e47c-4c6e-95a8-9ec117dab014" />
+<img width="601" height="265" alt="image" src="https://github.com/user-attachments/assets/25102651-e854-41e1-96c9-bb714f5ba032" />
+
 
 - ##### Hirschschädel
 <img width="640" height="426" alt="image" src="https://github.com/user-attachments/assets/8d761399-e18b-4698-9b85-abe88b1c0c8d" />
