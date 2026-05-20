@@ -80,7 +80,7 @@
 
 - ##### Augenmaske - jedes Holz
 <img width="353" height="360" alt="image" src="https://github.com/user-attachments/assets/e4772d27-c14b-4fb9-8f47-149f29807730" />
-<img width="452" height="201" alt="image" src="https://github.com/user-attachments/assets/bdaa8468-c387-4faf-a0c3-f9c64d6b0a2e" />
+
 
 
 ## Gegenstände
