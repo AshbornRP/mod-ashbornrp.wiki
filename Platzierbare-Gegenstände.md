@@ -78,14 +78,15 @@
 
 
 - ##### neckpart_pearl
-<img width="285" height="204" alt="image" src="https://github.com/user-attachments/assets/54b89e13-bc31-47eb-a91d-bc04afbad35e" /> <img width="174" height="174" alt="image" src="https://github.com/user-attachments/assets/69909bfe-ce7e-4457-b0ef-87562b89cbcf" />
+<img width="285" height="204" alt="image" src="https://github.com/user-attachments/assets/54b89e13-bc31-47eb-a91d-bc04afbad35e" /> 
+<img width="174" height="174" alt="image" src="https://github.com/user-attachments/assets/69909bfe-ce7e-4457-b0ef-87562b89cbcf" />
 
 - ##### neckpart_armor
 <img width="305" height="200" alt="image" src="https://github.com/user-attachments/assets/654d148b-de72-4e49-9496-adb35799fcd5" /> 
 <img width="170" height="169" alt="image" src="https://github.com/user-attachments/assets/6ce169f8-9d93-4a46-b64c-aea51ee1282f" />
 
 - ##### neckpart_front_cloack
-<img width="296" height="254" alt="image" src="https://github.com/user-attachments/assets/6114f9e0-b69d-4502-bb26-b43de0b7c2e0" /> 
+<img width="296" height="254" alt="image" src="https://github.com/user-attachments/assets/6114f9e0-b69d-4502-bb26-b43de0b7c2e0" />
 <img width="168" height="170" alt="image" src="https://github.com/user-attachments/assets/4eae4989-9d6d-429e-b086-1c3169357f6d" />
 
 
