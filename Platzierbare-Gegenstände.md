@@ -72,10 +72,11 @@
 <img width="271" height="376" alt="image" src="https://github.com/user-attachments/assets/684ba9d6-7eec-4d78-b07e-48ec84495a06" />
 <img width="602" height="265" alt="image" src="https://github.com/user-attachments/assets/393a986f-29bd-439b-b006-eac1e37b89a6" />
 
+
+
 - ##### neckpart_base
 <img width="312" height="194" alt="image" src="https://github.com/user-attachments/assets/e7510961-65f6-4df4-9c5a-56c8f9591623" /> 
 <img width="170" height="169" alt="image" src="https://github.com/user-attachments/assets/4f535f72-98d6-4fd6-b982-4008073e32f0" />
-
 
 - ##### neckpart_pearl
 <img width="285" height="204" alt="image" src="https://github.com/user-attachments/assets/54b89e13-bc31-47eb-a91d-bc04afbad35e" /> 
@@ -105,6 +106,41 @@
 <img width="172" height="170" alt="image" src="https://github.com/user-attachments/assets/e5aac5b8-d0dd-4ea3-b27f-070e779cd1ff" />
 
 
+
+
+- ##### cape_blank
+<img width="176" height="231" alt="image" src="https://github.com/user-attachments/assets/7d198487-5ab5-4a9f-a039-babdfb5a1ff3" /> 
+<img width="170" height="168" alt="image" src="https://github.com/user-attachments/assets/238a4b5d-5454-425f-8595-04ce4f794629" />
+
+
+- ##### cape_horn
+<img width="149" height="181" alt="image" src="https://github.com/user-attachments/assets/02fd7d41-152c-46fb-8aa0-a271c34a2e67" /> 
+<img width="170" height="172" alt="image" src="https://github.com/user-attachments/assets/928e2e51-58fb-48c7-9518-f0394b4c14e9" />
+
+
+- ##### cape_pearl
+<img width="124" height="204" alt="image" src="https://github.com/user-attachments/assets/bb1e80e3-9312-4e2c-869a-c1aab567a338" /> 
+<img width="181" height="168" alt="image" src="https://github.com/user-attachments/assets/65a67b38-ccf8-41b3-a337-76c6ed852bb1" />
+
+
+- ##### cape_banner
+<img width="146" height="221" alt="image" src="https://github.com/user-attachments/assets/b2d5b2f4-74b3-48ed-a156-cdc96b55c7cc" /> 
+<img width="170" height="170" alt="image" src="https://github.com/user-attachments/assets/2eb229a0-ea22-4cca-9ad8-a9cb273b438e" />
+
+
+- ##### cape_thick
+<img width="109" height="189" alt="image" src="https://github.com/user-attachments/assets/74ebca74-a952-472d-b3b5-7a8511f229aa" /> 
+<img width="169" height="168" alt="image" src="https://github.com/user-attachments/assets/9c18acbb-60c1-4ab7-93bb-0b05092bd629" />
+
+
+- ##### cape_hammer
+<img width="156" height="207" alt="image" src="https://github.com/user-attachments/assets/4cbd11b0-c759-449b-b09f-36ecb440cdd3" /> 
+<img width="176" height="174" alt="image" src="https://github.com/user-attachments/assets/3b1838cd-f20e-481b-9473-14bdc9359d86" />
+
+
+- ##### cape_moth
+<img width="194" height="244" alt="image" src="https://github.com/user-attachments/assets/a93151bd-b55b-4c96-b5e3-8c20eefd5512" /> 
+<img width="170" height="170" alt="image" src="https://github.com/user-attachments/assets/433932c3-495e-457e-a6fc-d995c9732427" />
 
 
 
