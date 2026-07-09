@@ -72,6 +72,41 @@
 <img width="271" height="376" alt="image" src="https://github.com/user-attachments/assets/684ba9d6-7eec-4d78-b07e-48ec84495a06" />
 <img width="602" height="265" alt="image" src="https://github.com/user-attachments/assets/393a986f-29bd-439b-b006-eac1e37b89a6" />
 
+- ##### neckpart_base
+<img width="312" height="194" alt="image" src="https://github.com/user-attachments/assets/e7510961-65f6-4df4-9c5a-56c8f9591623" /> 
+<img width="170" height="169" alt="image" src="https://github.com/user-attachments/assets/4f535f72-98d6-4fd6-b982-4008073e32f0" />
+
+
+- ##### neckpart_pearl
+<img width="285" height="204" alt="image" src="https://github.com/user-attachments/assets/54b89e13-bc31-47eb-a91d-bc04afbad35e" /> <img width="174" height="174" alt="image" src="https://github.com/user-attachments/assets/69909bfe-ce7e-4457-b0ef-87562b89cbcf" />
+
+- ##### neckpart_armor
+<img width="305" height="200" alt="image" src="https://github.com/user-attachments/assets/654d148b-de72-4e49-9496-adb35799fcd5" /> 
+<img width="170" height="169" alt="image" src="https://github.com/user-attachments/assets/6ce169f8-9d93-4a46-b64c-aea51ee1282f" />
+
+- ##### neckpart_front_cloack
+<img width="296" height="254" alt="image" src="https://github.com/user-attachments/assets/6114f9e0-b69d-4502-bb26-b43de0b7c2e0" /> 
+<img width="168" height="170" alt="image" src="https://github.com/user-attachments/assets/4eae4989-9d6d-429e-b086-1c3169357f6d" />
+
+
+- ##### neckpart_floof
+<img width="364" height="280" alt="image" src="https://github.com/user-attachments/assets/70d102c4-7091-4636-b8fe-88c4d501b5d3" /> 
+<img width="172" height="168" alt="image" src="https://github.com/user-attachments/assets/9ea1b1ea-067f-480d-8dd8-065a49d148ac" />
+
+
+- ##### neckpart_holder
+<img width="272" height="191" alt="image" src="https://github.com/user-attachments/assets/e30c71f8-abfc-48f3-8067-8142d3f4ef5f" /> 
+<img width="173" height="169" alt="image" src="https://github.com/user-attachments/assets/2209a3b1-83ee-46b8-9256-d4e6fe2bf52f" />
+
+
+- ##### neckpart_thorns
+<img width="301" height="170" alt="image" src="https://github.com/user-attachments/assets/84e25334-ce6e-4900-9276-6cab04859674" /> 
+<img width="172" height="170" alt="image" src="https://github.com/user-attachments/assets/e5aac5b8-d0dd-4ea3-b27f-070e779cd1ff" />
+
+
+
+
+
 ## Masken - So hergerichtet das man seinem Skin nurnoch eine Kutte anziehen muss und das Gesicht freibleibt damit man es mit dieser Cosmetic bedecken kann.
 
 - ##### Pest - Schnabelmaske - jede Blumenart
