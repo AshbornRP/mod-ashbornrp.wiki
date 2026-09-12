@@ -12,9 +12,18 @@
 <img width="449" height="520" alt="image" src="https://github.com/user-attachments/assets/8cc6cc96-e47c-4c6e-95a8-9ec117dab014" />
 <img width="601" height="265" alt="image" src="https://github.com/user-attachments/assets/25102651-e854-41e1-96c9-bb714f5ba032" />
 
+- ##### Federhut
+<img width="484" height="228" alt="image" src="https://github.com/user-attachments/assets/321a7c8c-e262-4781-bf7d-222bacc8a35f" />
+
 
 - ##### Hirschschädel
 <img width="640" height="426" alt="image" src="https://github.com/user-attachments/assets/8d761399-e18b-4698-9b85-abe88b1c0c8d" />
+<img width="485" height="234" alt="image" src="https://github.com/user-attachments/assets/2740359c-675d-4540-883b-de64668f28ad" />
+
+- ##### Kuhkopf
+<img width="486" height="229" alt="image" src="https://github.com/user-attachments/assets/5954df5d-0e77-4d4e-9ea5-1e7b6e3a3c43" />
+
+
 
 - ##### Strohhut
 <img width="494" height="312" alt="image" src="https://github.com/user-attachments/assets/761fbd2e-a421-4e6e-a40a-50e53be7704c" />
@@ -57,6 +66,7 @@
 
 - ##### Cowboyhut
 <img width="279" height="169" alt="image" src="https://github.com/user-attachments/assets/ba1d7d49-0239-4a85-9790-5135291fa575" />
+<img width="489" height="233" alt="image" src="https://github.com/user-attachments/assets/93e68b0c-6ed3-4029-ba67-acc7dfd78fce" />
 
 
 
@@ -152,6 +162,24 @@
 
 - ##### Augenmaske - jedes Holz
 <img width="353" height="360" alt="image" src="https://github.com/user-attachments/assets/e4772d27-c14b-4fb9-8f47-149f29807730" />
+
+- ##### Four Eyes Mask
+<img width="483" height="234" alt="image" src="https://github.com/user-attachments/assets/3aa7d87f-aaec-4228-95f8-65da76d91e94" />
+
+- ##### Drachenmaske
+<img width="486" height="232" alt="image" src="https://github.com/user-attachments/assets/c5325bad-2e8c-45a2-94a8-c6db77ade101" />
+
+- ##### Terror Mask
+<img width="484" height="233" alt="image" src="https://github.com/user-attachments/assets/4b80a0dc-44e0-47b0-a110-311a3d2d39e1" />
+
+- ##### Hasenmaske
+<img width="484" height="229" alt="image" src="https://github.com/user-attachments/assets/3aaa95d0-49a4-433d-9d88-a3bda2c9ca8d" />
+
+- ##### Bärenmaske
+<img width="490" height="241" alt="image" src="https://github.com/user-attachments/assets/20ead346-d62b-4638-925d-d43e78a853ca" />
+
+- ##### Hochkrone
+<img width="485" height="228" alt="image" src="https://github.com/user-attachments/assets/7793d2ae-056a-4723-a212-6fbe78db54fc" />
 
 
 
