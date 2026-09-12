@@ -64,6 +64,9 @@
 <img width="420" height="353" alt="image" src="https://github.com/user-attachments/assets/617412a7-a692-48b1-8810-2381112dc3fd" />
 <img width="452" height="200" alt="image" src="https://github.com/user-attachments/assets/3a013133-15c1-4d25-96b0-71a741cc0a1d" />
 
+- ##### Herbstiger Hexenhut
+<img width="481" height="224" alt="image" src="https://github.com/user-attachments/assets/ba1bb2bb-32e6-4529-9248-e3a580a023b9" />
+
 - ##### Cowboyhut
 <img width="279" height="169" alt="image" src="https://github.com/user-attachments/assets/ba1d7d49-0239-4a85-9790-5135291fa575" />
 <img width="489" height="233" alt="image" src="https://github.com/user-attachments/assets/93e68b0c-6ed3-4029-ba67-acc7dfd78fce" />
